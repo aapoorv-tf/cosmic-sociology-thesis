@@ -7,9 +7,16 @@ A game-theoretic treatise and zero-dependency computational research repository 
 
 Read the full mathematical treatise in **[THESIS.md](THESIS.md)** (complete with formal proofs, evolutionary phase atlases, strictly causal relativistic agent-based simulations, and 6 figures).
 
-## Conclusions in Plain Language
+## Key Formal Results
 
-In science fiction (*The Dark Forest*), those two simple rules are often treated as guaranteeing one bleak outcome: a pitch-black sniper arena where every alien civilization hides and shoots on sight. When we formalize both axioms with rigorous game theory, evolutionary dynamics, and light-speed-limited galaxy simulations, a richer and more nuanced picture emerges:
+- **Relativistic Electronic Mail Collapse & Risk Dominance (Theorem 2.1):** Light-speed latency destroys common knowledge when preemption is risk-dominant, yet strong Cosmic Mutually Assured Destruction (MAD, $`\mathcal{R}_{\text{RD}} > \frac{1}{1-\varepsilon}`$) breaks the collapse even in the infinite survival-stake limit ($`L \to \infty`$).
+- **Scale-Invariant Cooperation Horizon (Theorem 3.2b):** Under strict Axiom 1 ($`L \to \infty`$), relativistic latency and technological singularities induce a finite, closed-form Critical Cooperation Radius $`d_{\text{coop}}^{*,\text{A1}}`$.
+- **4-Strategy QRE Replicator Ecology (Chapter 6):** Maps sharp bifurcations across Pure Dark Forest, Flash-Deterred Quiet Forest (quantifying bounded-rational QRE vs. exact-rational sliding-manifold sensitivity), Cosmic MAD ($`S+D`$), attracting heteroclinic cycles ($`S \to C \to D \to S`$), and post-Hopf 3-strategy Deterrent Coexistence ($`C+D+S`$).
+- **Impact-Local Relativistic ABM & Post-Scarcity Bistability (Chapters 7–8):** `349,176` light-cone causality checks confirm dual electromagnetic visibility (`53.0%` total EM under Cosmic MAD vs. `22.7%` under Dark Forest) and exact continuous 2D separatrix bistability (`96.39%` Permanent Silence vs. `3.61%` Open Cooperation at $`c_C = 0.4`$, $`\mu = 0`$).
+
+## Conclusions
+
+In *The Dark Forest*, by Liu Cixin, those two axioms are treated as guaranteeing one bleak outcome: a pitch-black sniper arena where every alien civilization hides and shoots on sight. When we formalize both axioms with rigorous game theory, evolutionary dynamics, and light-speed-limited galaxy simulations, a richer and more nuanced picture emerges:
 
 1. **The Dark Forest is not an automatic universal law—it is one of seven possible cosmic climates.** Depending on four physical "dials"—how fast technology leaps during light-speed communication delays, whether offense beats defense, how brightly weapon strikes flash to third-party observers, and how tight resource scarcity is—a galaxy can settle into **Pure Dark Forest**, a **Quiet / Flash-Deterred Forest**, **Local Neighborhood Federations**, **Cosmic Mutually Assured Destruction (MAD)**, **Boom-and-Bust Cyclic Eras** or **3-Way Deterrent Coexistence**, **Grabby Singleton Hegemony**, or **Weaponized-Commons Mutual Extinction**.
 2. **For young, single-planet civilizations like Earth, staying silent at home still beats shouting.** Listening passively reveals nothing about where you live. Actively broadcasting high-power signals from your homeworld sends out an expanding sphere of detectability whose volume grows with the cube of elapsed time ($`t^3`$). Even if **99% of alien civilizations are peaceful** and only **1% are hunters**, 600-year survival odds for a high-power homeworld broadcaster fall to **2.59%**. Worse, predators can cheaply broadcast friendly bait from disposable decoy probes ("Honey-Pot Traps"), so receiving an apparently friendly signal never proves it is safe to reply from home.
@@ -18,13 +25,6 @@ In science fiction (*The Dark Forest*), those two simple rules are often treated
    - If firing a weapon lights up the sky and exposes the shooter to nearby hunters, slightly noisy/bounded-rational hunters settle into a **Hider-dominated Quiet Forest** (~84% Hiders), whereas infinitely precise rational calculators shut off firing so abruptly that **open Cooperators overtake Hiders** (63% vs. 7%).
    - Even in the green "Deterrent Coexistence" zone where Sentinels (87%) and open Cooperators (11%) coexist statically, a **~2.2% Hunter minority is mathematically indispensable**—without predators, unarmed Cooperators save money on defense upkeep and crowd out Sentinels completely!
 5. **Only giving up endless physical growth solves long-run crowding—yet historical trauma can lock silence in forever.** Exponential growth fills up even an astronomical resource endowment remarkably quickly: a sector starting 300 billion times larger than its civilizations saturates in just **2,244 years** at 1% annual growth. Long-run multi-civilization peace therefore requires relaxing Axiom 2 (transitioning to bounded, intensive growth). Even then, if running active beacons carries *any* modest ongoing energy upkeep, silence becomes a permanent evolutionary attractor: in our post-scarcity simulations, **96.39%** of possible starting galaxies remain permanently locked in radio silence—and **100%** are trapped if lingering legacy hunters ever exceeded **4.35%**.
-
-## Key Formal Results
-
-- **Relativistic Electronic Mail Collapse & Risk Dominance (Theorem 2.1):** Light-speed latency destroys common knowledge when preemption is risk-dominant, yet strong Cosmic Mutually Assured Destruction (MAD, $`\mathcal{R}_{\text{RD}} > \frac{1}{1-\varepsilon}`$) breaks the collapse even in the infinite survival-stake limit ($`L \to \infty`$).
-- **Scale-Invariant Cooperation Horizon (Theorem 3.2b):** Under strict Axiom 1 ($`L \to \infty`$), relativistic latency and technological singularities induce a finite, closed-form Critical Cooperation Radius $`d_{\text{coop}}^{*,\text{A1}}`$.
-- **4-Strategy QRE Replicator Ecology (Chapter 6):** Maps sharp bifurcations across Pure Dark Forest, Flash-Deterred Quiet Forest (quantifying bounded-rational QRE vs. exact-rational sliding-manifold sensitivity), Cosmic MAD ($`S+D`$), attracting heteroclinic cycles ($`S \to C \to D \to S`$), and post-Hopf 3-strategy Deterrent Coexistence ($`C+D+S`$).
-- **Impact-Local Relativistic ABM & Post-Scarcity Bistability (Chapters 7–8):** `349,176` light-cone causality checks confirm dual electromagnetic visibility (`53.0%` total EM under Cosmic MAD vs. `22.7%` under Dark Forest) and exact continuous 2D separatrix bistability (`96.39%` Permanent Silence vs. `3.61%` Open Cooperation at $`c_C = 0.4`$, $`\mu = 0`$).
 
 ## Repository Structure
 
