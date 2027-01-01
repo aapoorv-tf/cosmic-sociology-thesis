@@ -1,5 +1,5 @@
 """
-Automated Structural & Mathematical Formatting Audit for THESIS.md
+Automated Structural & GitHub-Safe Mathematical Formatting Audit for THESIS.md
 """
 from __future__ import annotations
 
@@ -13,19 +13,19 @@ THESIS_PATH = REPO_ROOT / "THESIS.md"
 def main() -> None:
     txt = THESIS_PATH.read_text(encoding="utf-8")
 
-    # 1. Display math balance
-    disp = txt.count("$$")
-    assert disp % 2 == 0, f"Unbalanced $$: {disp}"
+    # 1. Count fenced ```math display blocks and list-indented $`\displaystyle ...`$ equations
+    math_fences = re.findall(r"```math\s*(.*?)```", txt, flags=re.S)
+    disp_inline = re.findall(r"\$`\\displaystyle .*?`\$", txt)
 
-    # 2. Inline math balance per line (excluding fenced code blocks, $$ blocks, and inline backticks)
+    # 2. Verify all inline math uses GitHub-safe $`...`$ and zero unbalanced/bare $ remain
     clean = re.sub(r"```.*?```", "", txt, flags=re.S)
-    clean = re.sub(r"\$\$.*?\$\$", "", clean, flags=re.S)
-    for idx, line in enumerate(clean.splitlines(), 1):
+    inline_gh = re.findall(r"\$`[^`]+`\$", clean)
+    no_gh_math = re.sub(r"\$`[^`]+`\$", "", clean)
+    for idx, line in enumerate(no_gh_math.splitlines(), 1):
         l2 = line.replace(r"\$", "")
         l2 = re.sub(r"`[^`]*`", "", l2)
-        cnt = l2.count("$")
-        if cnt % 2 != 0:
-            raise AssertionError(f"Unbalanced inline $ on line {idx}: {line}")
+        if "$" in l2:
+            raise AssertionError(f"Unprotected or unbalanced $ on line {idx}: {line}")
 
     # 3. Verify all relative markdown file links resolve inside the repository
     rel_links = re.findall(r"(?<!!)\[[^\]]+\]\(([^)#\s]+)(?:#[^)\s]*)?\)", txt)
@@ -56,7 +56,8 @@ def main() -> None:
 
     print(
         f"AUDIT PASSED: {len(txt.splitlines())} lines, {len(txt.split())} words, "
-        f"{disp // 2} display eqs, {checked_links} verified relative links, "
+        f"{len(math_fences)} math fences + {len(disp_inline)} list display eqs, "
+        f"{len(inline_gh)} GitHub-safe inline eqs, {checked_links} verified relative links, "
         f"{len(imgs)} verified figures!"
     )
 
